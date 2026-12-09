@@ -4,9 +4,8 @@ WinkLinuxC is a lightweight Linux distribution built around a custom C-based ini
 
 ## Features
 
-- Custom WinkShell
-- Custom init system
-- WinkFetch system information utility
+- Custom WinkShell with integrated WinkFetch system information utility
+- Custom C-based init system
 - Alpine Linux userspace
 - Linux kernel
 - Limine bootloader
@@ -14,17 +13,16 @@ WinkLinuxC is a lightweight Linux distribution built around a custom C-based ini
 
 ## Current version
 
-**0.2** — Initial public release.
+**1.0b** — Experimental development release.
 
 ## Building
 
 The root `CMakeLists.txt` builds the C programs:
 
-- `init`
-- `sh`
-- `winkfetch`
+- `init` — system initialization, filesystem mounting, and shell startup.
+- `winksh` — custom WinkLinuxC shell with integrated WinkFetch functionality.
 
-Full ISO creation currently uses the project's separate build setup.
+Full ISO creation uses the project's separate build setup.
 
 ## Booting
 
