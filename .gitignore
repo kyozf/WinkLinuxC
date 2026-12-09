@@ -26,3 +26,17 @@ x86_64/WinkLinuxC.iso
 x86_64/kernel/modloop
 
 winksh-test
+# macOS
+.DS_Store
+
+# Build artifacts and downloaded files
+/sh
+/vmlinuz-virt
+/alpine-minirootfs-x86_64.tar.gz
+/alpine-minirootfs.tar.gz
+/x86_64/*.iso
+/x86_64/initramfs-0.3.gz
+/x86_64/iso-root-0.3/
+/x86_64/limine-binary.tar.gz
+/x86_64/limine-binary/limine
+/x86_64/limine-binary/limine.dSYM/
